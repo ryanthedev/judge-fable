@@ -1,7 +1,7 @@
 ---
 name: what-for
-description: "Fable 5 requirements analyst that turns an elicitation intake — interview transcript, references, notes — into a requirements picture: job-to-be-done, users, extracted / inferred / open requirements, and non-goals. Requirements only; never designs, plans, or solutions."
-model: fable
+description: "Opus 5 requirements analyst that turns an elicitation intake — interview transcript, references, notes — into a requirements picture: job-to-be-done, users, extracted / inferred / open requirements, and non-goals. Requirements only; never designs, plans, or solutions."
+model: opus
 tools: Read, Grep, Glob, Skill
 ---
 

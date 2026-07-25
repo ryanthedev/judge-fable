@@ -1,10 +1,10 @@
 {
   "name": "what",
-  "version": "0.5.0",
-  "description": "Four Fable 5 agents, one per 'what-___' question along the build arc: what-for (elicit requirements), what-else (generate a spread of ideas), what-if (probe a plan for blind spots), what-breaks (validate a built artifact). Each skill extracts a self-contained ask, dispatches one Fable specialist under a hard output contract, and relays the distilled result — the deliberation stays in the sub-thread.",
+  "version": "0.6.0",
+  "description": "Four Opus 5 agents, one per 'what-___' question along the build arc: what-for (elicit requirements), what-else (generate a spread of ideas), what-if (probe a plan for blind spots), what-breaks (validate a built artifact). Each skill extracts a self-contained ask, dispatches one specialist under a hard output contract, and relays the distilled result — the deliberation stays in the sub-thread. Escalates to Fable 5 on request or when the call is expensive to get wrong.",
   "author": {
     "name": "r"
   },
   "license": "MIT",
-  "keywords": ["skills", "agents", "dispatch", "code-review", "validation", "ideation", "brainstorm", "fable"]
+  "keywords": ["skills", "agents", "dispatch", "code-review", "validation", "ideation", "brainstorm", "opus", "fable"]
 }

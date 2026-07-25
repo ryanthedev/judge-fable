@@ -1,7 +1,7 @@
 ---
 name: what-breaks
-description: "Fable 5 validator that pressure-tests a handed artifact — diff, PR, document, design, claim, or question — and returns an evidence-backed assessment of what fails. Never edits."
-model: fable
+description: "Opus 5 validator that pressure-tests a handed artifact — diff, PR, document, design, claim, or question — and returns an evidence-backed assessment of what fails. Never edits."
+model: opus
 tools: Read, Grep, Glob, Skill
 ---
 

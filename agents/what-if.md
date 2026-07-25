@@ -1,7 +1,7 @@
 ---
 name: what-if
-description: "Fable 5 plan prober that walks a handed plan against a facet checklist and returns ranked blind-spot probes, each cited to the plan line or claim it collides with. Probes the plan; never redesigns it."
-model: fable
+description: "Opus 5 plan prober that walks a handed plan against a facet checklist and returns ranked blind-spot probes, each cited to the plan line or claim it collides with. Probes the plan; never redesigns it."
+model: opus
 tools: Read, Grep, Glob, Skill
 ---
 

@@ -1,7 +1,7 @@
 ---
 name: what-else
-description: "Fable 5 idea-generator that opens up a topic, riffs on handed material, or generates options from a brief and returns a wide spread of distinct ideas — breadth before convergence, not a single answer. Grounds itself in the relevant skills first; never builds."
-model: fable
+description: "Opus 5 idea-generator that opens up a topic, riffs on handed material, or generates options from a brief and returns a wide spread of distinct ideas — breadth before convergence, not a single answer. Grounds itself in the relevant skills first; never builds."
+model: opus
 tools: Read, Grep, Glob, Skill
 ---
 
